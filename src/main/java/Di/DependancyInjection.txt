@@ -1,0 +1,35 @@
+1. Target Class (or Target Object)
+	The Target Class is the class that uses the services of other classes to perform its job. 
+	Burger class is (target Object) because its needs External Logics(like burgerServices).
+	
+2. Dependent Class (or Dependent Object)
+	The Dependent Class is the one that provides the service or business logic.
+ 	The Target class "depends" on This class to function.
+
+Example : The Mcdonald's and Kfc classes are the dependent objects because they contain the actual logic that Burger calls upon
+
+3.	Dependency Injection:
+ 	This is the process of injecting --> the dependent object into the target class so they can work together.
+
+		#Burger class -- Target class
+		#Mcdonald's class -- Dependent Object
+		#Kfc class -- Dependent Object
+		
+The Benefits 
+
+Loose Coupling: Classes aren't glued together; you can swap components easily.
+Testability: I can inject a "Mock" or "Fake" object during testing without needing a real database or server.
+Maintainability: Changes in one class don't force a ripple effect of changes in other classes.
+
+* SETTER INJECTION
+	The process of Injecting Dependant Object into Target class Using SETTER Method.
+	
+* CONSTRUCTOR INJECTION
+	The process of Injecting Dependant Object into Target class Using CONSTRUCTOR.
+
+* COMPOSITION:- a design technique where a class contains instances of other classes as member variables to achieve code reuse
+
+4. IOC
+	Inversion of Control: By handing over the responsibility of object creation to Spring, 
+	your application becomes more loosely coupled
+	

@@ -1,0 +1,21 @@
+1. Inversion Of Control(IOC)
+	we need to Talk to Spring by 
+	* XML Approach
+	* Xml + Annonation Approach
+	* Spring boot Approach
+	
+2. Identification: Spring identifies these beans based on configuration (either through XML files or annotations like @Component,
+	@Service, or @Bean). 
+	
+3. * XML Approach
+	here , in main Method , 
+	create ApplicationContext container = newClassPathApplicationContext("newFile.xml");
+	(newFile.xml) --> saying to spring ,we have say in this file contains Beans to create ,refer(src/main/resources/applicationConfig.xml)
+	
+	* The XML configuration approach is the traditional way to manage the Spring IoC container and define beans. 
+	  In this approach, you use an external XML file (newFile.xml) to explicitly tell the Spring framework
+	  which objects (beans) it should create, manage, and how to inject dependencies between them.
+	  
+	 * Tag for Setter Injection
+	 
+	 * tag for Construtor Injection
